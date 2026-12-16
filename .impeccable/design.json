@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-16T18:02:03+08:00",
+  "title": "Design System: 夜航记录",
+  "extensions": {
+    "colorMeta": {
+      "background": {"role": "neutral", "displayName": "Black Field", "canonical": "#000000", "tonalRamp": ["#000000", "#080808", "#101010", "#1a1a1a", "#262626", "#3a3a3a", "#6a6a6a", "#a0a0a0"]},
+      "foreground": {"role": "primary", "displayName": "Primary Light", "canonical": "#e8eee8", "tonalRamp": ["#3f4540", "#596059", "#747d75", "#909a91", "#abb5ac", "#c4ccc4", "#d6ddd7", "#e8eee8"]},
+      "muted": {"role": "neutral", "displayName": "Muted", "canonical": "#a7b1a8", "tonalRamp": ["#3b423c", "#566057", "#6d796f", "#849087", "#a7b1a8", "#bcc5bd", "#d0d7d1", "#e5e9e5"]},
+      "muted-low": {"role": "neutral", "displayName": "Low Muted", "canonical": "#7e8a80", "tonalRamp": ["#303731", "#465148", "#5d695f", "#738075", "#7e8a80", "#97a398", "#b4beb5", "#d1d7d1"]},
+      "green": {"role": "secondary", "displayName": "Ambient Green", "canonical": "#88ae8c", "tonalRamp": ["#26382a", "#3d5841", "#557d59", "#6d9871", "#88ae8c", "#9ebe9f", "#b7cfb8", "#d0e1d0"]},
+      "green-light": {"role": "secondary", "displayName": "Ambient Light", "canonical": "#b7d2b8", "tonalRamp": ["#4a5c4b", "#66806a", "#819c84", "#9eb69f", "#b7d2b8", "#c7dcc7", "#d7e7d7", "#e7f1e7"]},
+      "line": {"role": "neutral", "displayName": "Fine Line", "canonical": "rgba(232, 238, 232, 0.1)", "tonalRamp": ["rgba(232,238,232,0.04)", "rgba(232,238,232,0.06)", "rgba(232,238,232,0.08)", "rgba(232,238,232,0.1)", "rgba(232,238,232,0.14)", "rgba(232,238,232,0.2)", "rgba(232,238,232,0.32)", "rgba(232,238,232,0.48)"]},
+      "selection": {"role": "tertiary", "displayName": "Selection", "canonical": "#24482c", "tonalRamp": ["#0d1c11", "#16301c", "#24482c", "#365f3f", "#4d7555", "#688b6e", "#89a78d", "#b1c4b2"]},
+      "copy-soft": {"role": "neutral", "displayName": "Copy Soft", "canonical": "#c0c9c1", "tonalRamp": ["#505850", "#697169", "#818981", "#99a29a", "#b0bab1", "#c0c9c1", "#d4dbd4", "#e6ebe6"]},
+      "copy": {"role": "neutral", "displayName": "Copy", "canonical": "#d3dbd4", "tonalRamp": ["#505751", "#697168", "#818982", "#99a29a", "#b0bab1", "#c3cac4", "#d3dbd4", "#e5eae5"]},
+      "glow-strong": {"role": "tertiary", "displayName": "Strong Glow", "canonical": "rgba(36, 88, 46, 0.5)", "tonalRamp": ["rgba(36,88,46,0.12)", "rgba(36,88,46,0.18)", "rgba(36,88,46,0.24)", "rgba(36,88,46,0.32)", "rgba(36,88,46,0.5)", "rgba(36,88,46,0.62)", "rgba(36,88,46,0.74)", "rgba(36,88,46,0.86)"]},
+      "glow-deep": {"role": "tertiary", "displayName": "Deep Glow", "canonical": "rgba(25, 68, 34, 0.34)", "tonalRamp": ["rgba(25,68,34,0.10)", "rgba(25,68,34,0.16)", "rgba(25,68,34,0.22)", "rgba(25,68,34,0.34)", "rgba(25,68,34,0.46)", "rgba(25,68,34,0.58)", "rgba(25,68,34,0.72)", "rgba(25,68,34,0.84)"]},
+      "glow-soft": {"role": "tertiary", "displayName": "Soft Glow", "canonical": "rgba(29, 76, 39, 0.32)", "tonalRamp": ["rgba(29,76,39,0.08)", "rgba(29,76,39,0.14)", "rgba(29,76,39,0.22)", "rgba(29,76,39,0.32)", "rgba(29,76,39,0.44)", "rgba(29,76,39,0.58)", "rgba(29,76,39,0.72)", "rgba(29,76,39,0.84)"]},
+      "glow-trace": {"role": "tertiary", "displayName": "Glow Trace", "canonical": "rgba(17, 47, 24, 0.24)", "tonalRamp": ["rgba(17,47,24,0.06)", "rgba(17,47,24,0.10)", "rgba(17,47,24,0.16)", "rgba(17,47,24,0.24)", "rgba(17,47,24,0.36)", "rgba(17,47,24,0.50)", "rgba(17,47,24,0.64)", "rgba(17,47,24,0.78)"]},
+      "ambient-particle": {"role": "tertiary", "displayName": "Ambient Particle", "canonical": "rgba(136, 174, 140, 0.64)", "tonalRamp": ["rgba(136,174,140,0.08)", "rgba(136,174,140,0.12)", "rgba(136,174,140,0.18)", "rgba(136,174,140,0.24)", "rgba(136,174,140,0.32)", "rgba(136,174,140,0.42)", "rgba(136,174,140,0.54)", "rgba(136,174,140,0.64)"]}
+    },
+    "typographyMeta": {
+      "display": {"displayName": "Ambient Display", "purpose": "The single sparse hero title."},
+      "headline": {"displayName": "Reading Headline", "purpose": "Section and article headings."},
+      "title": {"displayName": "Entry Title", "purpose": "Featured and article-row headlines."},
+      "body": {"displayName": "Chinese Body", "purpose": "Interface copy and the 70-character reading measure."},
+      "label": {"displayName": "Quiet Label", "purpose": "Navigation, metadata, counts, and controls."}
+    },
+    "shadows": [],
+    "motion": [
+      {"name": "glow-breathe", "value": "30s ease-in-out infinite alternate", "purpose": "Main hero glow breathing."},
+      {"name": "glow-drift", "value": "42s ease-in-out infinite alternate", "purpose": "Secondary hero glow drifting."},
+      {"name": "reading-breathe", "value": "36s ease-in-out infinite alternate", "purpose": "Reading-mast glow breathing."},
+      {"name": "particles-float-near", "value": "74s ease-in-out infinite alternate", "purpose": "Slowly drift the sparse near particle group."},
+      {"name": "particles-float-far", "value": "96s ease-in-out infinite alternate", "purpose": "Add a quieter second particle layer; hidden on mobile."},
+      {"name": "link-transition", "value": "180ms ease", "purpose": "Link and text hover color transition."}
+    ],
+    "breakpoints": [
+      {"name": "medium", "value": "900px"},
+      {"name": "mobile", "value": "680px"}
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Navigation",
+      "kind": "nav",
+      "refersTo": "primary-nav",
+      "description": "A text-only Chinese navigation rail on the black header.",
+      "html": "<nav class=\"ds-primary-nav\" aria-label=\"主要导航\"><a href=\"#archive\">文章</a><a href=\"#about\">关于</a><a href=\"#article\">读一篇</a></nav>",
+      "css": ".ds-primary-nav { display: flex; align-items: center; gap: clamp(1.2rem, 3vw, 2.4rem); color: #a7b1a8; font-size: 0.8rem; } .ds-primary-nav a { color: inherit; text-decoration: none; transition: color 180ms ease; } .ds-primary-nav a:hover { color: #b7d2b8; } .ds-primary-nav a:focus-visible { outline: 2px solid #b7d2b8; outline-offset: 4px; }"
+    },
+    {
+      "name": "Topic Filter",
+      "kind": "chip",
+      "refersTo": "filter-button",
+      "description": "A transparent topic control with an active underline.",
+      "html": "<button class=\"ds-filter\" type=\"button\" aria-pressed=\"true\">全部</button>",
+      "css": ".ds-filter { position: relative; min-height: 42px; padding: 0.45rem 0; border: 0; border-radius: 0; background: transparent; color: #a7b1a8; font-size: 0.8rem; cursor: pointer; } .ds-filter[aria-pressed=\"true\"] { color: #e8eee8; } .ds-filter[aria-pressed=\"true\"]::after { position: absolute; right: 0; bottom: 0; left: 0; height: 1px; background: #88ae8c; content: \"\"; } .ds-filter:hover { color: #b7d2b8; } .ds-filter:focus-visible { outline: 2px solid #b7d2b8; outline-offset: 4px; }"
+    },
+    {
+      "name": "Article Search",
+      "kind": "input",
+      "refersTo": "search-input",
+      "description": "A transparent underlined search field used by the archive.",
+      "html": "<label class=\"ds-search\"><span>搜索文章</span><input type=\"search\" placeholder=\"输入标题或关键词\" aria-label=\"搜索文章\"></label>",
+      "css": ".ds-search { display: grid; width: min(100%, 260px); gap: 0.3rem; color: #a7b1a8; font-size: 0.8rem; } .ds-search input { width: 100%; min-height: 40px; padding: 0.35rem 0; border: 0; border-bottom: 1px solid rgba(232,238,232,0.1); border-radius: 0; background: transparent; color: #e8eee8; font-size: 1rem; } .ds-search input::placeholder { color: #7e8a80; opacity: 1; } .ds-search input:focus-visible { outline: 2px solid #b7d2b8; outline-offset: 4px; }"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "text-link",
+      "description": "A sparse inline reading link with a quiet directional arrow.",
+      "html": "<a class=\"ds-text-link\" href=\"#archive\">阅读文章 <span aria-hidden=\"true\">↗</span></a>",
+      "css": ".ds-text-link { display: inline-flex; align-items: center; gap: 0.65rem; color: #c0c9c1; font-size: 0.8rem; text-decoration: none; } .ds-text-link span { color: #88ae8c; } .ds-text-link:hover { color: #b7d2b8; } .ds-text-link:focus-visible { outline: 2px solid #b7d2b8; outline-offset: 4px; }"
+    },
+    {
+      "name": "Article Directory",
+      "kind": "nav",
+      "refersTo": "article-toc",
+      "description": "The sticky desktop and horizontal-mobile reading index.",
+      "html": "<nav class=\"ds-directory\" aria-label=\"文章目录\"><h2>文章目录</h2><a href=\"#article-city\">在雨停之前，先听见城市</a><a href=\"#article-margin\">页边空白里的房间</a></nav>",
+      "css": ".ds-directory { display: grid; gap: 0.4rem; } .ds-directory h2 { margin: 0 0 1rem; color: #7e8a80; font-size: 0.8rem; font-weight: 500; } .ds-directory a { display: block; padding: 0.35rem 0; color: #a7b1a8; font-size: 0.8rem; line-height: 1.6; text-decoration: none; } .ds-directory a:hover { color: #b7d2b8; } .ds-directory a:focus-visible { outline: 2px solid #b7d2b8; outline-offset: 4px; }"
+    },
+    {
+      "name": "Ambient Glow Field",
+      "kind": "custom",
+      "refersTo": "ambient-field",
+      "description": "The soft, drifting deep-green hero field with sparse, low-luminance floating points; no instrumentation or panel.",
+      "html": "<div class=\"ds-ambient\" aria-hidden=\"true\"><span class=\"ds-ambient-main\"></span><span class=\"ds-ambient-drift\"></span><span class=\"ds-particles-near\"></span><span class=\"ds-particles-far\"></span></div>",
+      "css": ".ds-ambient { position: relative; width: 100%; height: 260px; overflow: hidden; background: #000000; } .ds-ambient-main, .ds-ambient-drift { position: absolute; display: block; border-radius: 50%; filter: blur(58px); } .ds-ambient-main { top: 48%; left: 50%; width: 66%; height: 72%; transform: translate(-50%, -50%); background: radial-gradient(ellipse, rgba(36,88,46,0.5) 0%, rgba(25,68,34,0.34) 38%, transparent 72%); animation: ds-breathe 30s ease-in-out infinite alternate; } .ds-ambient-drift { top: 40%; left: 57%; width: 42%; height: 62%; background: radial-gradient(ellipse, rgba(29,76,39,0.32) 0%, rgba(17,47,24,0.24) 43%, transparent 74%); animation: ds-drift 42s ease-in-out infinite alternate; } .ds-particles-near, .ds-particles-far { position: absolute; z-index: 0; inset: -8%; pointer-events: none; background-repeat: no-repeat; } .ds-particles-near { opacity: 0.36; background-image: radial-gradient(circle 1.4px at 9% 22%, rgba(136,174,140,0.64), transparent), radial-gradient(circle 1.4px at 91% 68%, rgba(136,174,140,0.64), transparent); animation: ds-particle-float 74s ease-in-out infinite alternate; } .ds-particles-far { opacity: 0.22; background-image: radial-gradient(circle 1px at 34% 17%, rgba(136,174,140,0.64), transparent), radial-gradient(circle 1px at 76% 86%, rgba(136,174,140,0.64), transparent); animation: ds-particle-float 96s ease-in-out infinite alternate; } @keyframes ds-breathe { from { transform: translate(-51%, -49%) scale(0.94); opacity: 0.62; } to { transform: translate(-49%, -51%) scale(1.08); opacity: 0.88; } } @keyframes ds-drift { from { transform: translate3d(-18px,12px,0) scale(0.94); opacity: 0.52; } to { transform: translate3d(22px,-16px,0) scale(1.08); opacity: 0.82; } } @keyframes ds-particle-float { from { transform: translate3d(-8px,7px,0); } to { transform: translate3d(10px,-9px,0); } } @media (max-width:680px) { .ds-particles-near { opacity: 0.28; animation-duration: 88s; } .ds-particles-far { display: none; } } @media (prefers-reduced-motion: reduce) { .ds-ambient-main, .ds-ambient-drift, .ds-particles-near, .ds-particles-far { animation: none; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "深海呼吸光场",
+    "overview": "夜航记录是一处以文字为中心的纯黑阅读空间。它以极简呼吸光晕为主视觉：一团或多团低亮度深绿色光场缓慢呼吸、漂移，辅以少量细小、低亮度的环境粒子，像深海微光而不是仪表、数据图或发光装饰。粒子只在光域边缘缓慢浮动，避开文字；移动端减少一层，减少动态效果偏好下保持静止。文字保持稀少、柔和且有明确层级；画面依靠开阔的黑色空间、柔软光域和细少的文案建立静谧。\n\n界面既作为博客索引，也作为阅读器。纯黑是主基底，深绿只用于大范围柔光，前景文字始终清楚可读。拒绝新霓虹色、复杂线条、卡片堆叠、仪表刻度、波形和装饰性信号图形。",
+    "keyCharacteristics": ["Pure black canvas with low-luminance deep-green ambient fields", "A few dim, slowly drifting points kept behind and away from copy", "Sparse Chinese editorial typography", "Slow breathing and drifting instead of abrupt ornament", "Open article rows and fine dividers rather than cards", "Static browsing and reading preserved over visual effect"],
+    "rules": [
+      {"name": "The Low-Luminance Rule", "body": "Ambient color stays deep and diffuse; green glows may breathe but must never become saturated neon or an illuminated panel.", "section": "colors"},
+      {"name": "The One-Field Rule", "body": "The page may use one or more soft fields, but text and content remain the primary object and no field becomes a decorative instrument.", "section": "colors"},
+      {"name": "The Particle Restraint Rule", "body": "Keep particles few, dim, non-interactive, and away from copy; hide the distant layer on mobile and pause all ambient loops when offscreen or hidden.", "section": "colors"},
+      {"name": "The Restraint Type Rule", "body": "One clear title carries the hierarchy; avoid stacked display lines, condensed numerals, mono labels, and instrumentation-like text.", "section": "typography"},
+      {"name": "The Reading Measure Rule", "body": "Reading copy is capped at 70ch by `--measure: 70ch`, and mobile reading line-height is 1.85.", "section": "typography"},
+      {"name": "The Flat-By-Default Rule", "body": "No component adds shadows or floating elevation. Separation comes from fine lines and open space.", "section": "elevation"},
+      {"name": "The Underlay Rule", "body": "Glow fields remain behind text and pointer-inert; they are atmosphere, not interactive surfaces.", "section": "elevation"}
+    ],
+    "dos": [
+      "Do Keep the ambient field deep green, low-luminance, blurred, and physically subordinate to text.",
+      "Do Use the 1120px shell and 64px desktop / 40px mobile shell gutters.",
+      "Do Preserve keyboard focus, skip links, semantic headings, and article labels.",
+      "Do Preserve topic filtering, live result count, search, empty state, and all article anchors.",
+      "Do Use “写作者” and clearly label all essay titles and summaries as illustrative samples.",
+      "Do Keep particles sparse, dim, and at the edges; use one layer on mobile."
+    ],
+    "donts": [
+      "Don't Add gauges, waveforms, illuminated numbers, decorative instrumentation, or neon green.",
+      "Don't Turn the particles into a dense star field or let them compete with article text.",
+      "Don't Turn glows into cards, borders, panels, or high-saturation background zones.",
+      "Don't Add unrelated cards, badges, shadows, or a secondary accent system.",
+      "Don't Invent an author identity, biography, history, credentials, or real article claims.",
+      "Don't Reintroduce the discarded shortwave console, rust signal colors, or mono station treatment."
+    ]
+  }
+}
